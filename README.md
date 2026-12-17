@@ -1,1 +1,1 @@
-# yapay-zeka-ile-kariyer-planlamas-
+# yapay-zeka-ile-kariyer-planlaması-
